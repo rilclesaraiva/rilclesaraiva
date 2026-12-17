@@ -1,6 +1,6 @@
 # Rilcle Saraiva
 
-Independent developer based in Belém, Brazil. I build free, open-source apps and web tools that respect your privacy: no ads, no accounts, no trackers.
+Independent developer based in Belém, Brazil. I build free, open-source apps and web tools, with privacy as a starting point.
 
 [Email](mailto:saraivarilcle@gmail.com) · [Support my work](https://buymeacoffee.com/saraivarilcle)
 
@@ -8,14 +8,14 @@ Independent developer based in Belém, Brazil. I build free, open-source apps an
 
 ## Principles
 
-Every project follows the same rules.
+What I aim for in every project.
 
 | Principle | In practice |
 |---|---|
-| Free | No ads, no paid tier, no in-app purchases |
-| Private | No account, no analytics, no telemetry. Data stays on your device |
+| Free to use | The core of every project is free |
+| Private by default | Collect as little as possible, keep data on your device when I can, and say exactly what leaves it |
 | Open source | Licensed under GPLv3. Anyone can read, study and improve the code |
-| Transparent about AI | I use AI to write most of the code and say so in every project. I decide what gets built, review it and test it on real devices |
+| Transparent | About AI: I use it to write most of the code, and I decide what gets built, review it and test it on real devices. About money: if a project ever uses ads or paid extras, its README and privacy policy say so |
 
 ---
 
@@ -84,4 +84,4 @@ A few things worth reading in the code.
 
 Found a bug or have an idea? Open an issue on any project or send me an email. If one of my projects helped you, you can [chip in](https://buymeacoffee.com/saraivarilcle). It is always optional.
 
-*Português: faço apps gratuitos, de código aberto e sem anúncios, com privacidade de verdade. Feito em Belém.*
+*Português: faço apps e ferramentas gratuitos e de código aberto, com a privacidade como ponto de partida. Feito em Belém.*
