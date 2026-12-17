@@ -58,9 +58,27 @@ A few things worth reading in the code.
 
 ---
 
-## Tools
+## Stack
 
-Kotlin · Jetpack Compose · Material 3 · Android · JavaScript · Vite · Leaflet · Cloudflare Workers · GitHub Actions
+**Android**<br>
+![Kotlin](https://img.shields.io/badge/Kotlin-30363d?style=flat-square&logo=kotlin&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-30363d?style=flat-square&logo=jetpackcompose&logoColor=white)
+![Material Design](https://img.shields.io/badge/Material%203-30363d?style=flat-square&logo=materialdesign&logoColor=white)
+![Android](https://img.shields.io/badge/Android-30363d?style=flat-square&logo=android&logoColor=white)
+![Gradle](https://img.shields.io/badge/Gradle-30363d?style=flat-square&logo=gradle&logoColor=white)
+
+**Web**<br>
+![JavaScript](https://img.shields.io/badge/JavaScript-30363d?style=flat-square&logo=javascript&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-30363d?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-30363d?style=flat-square&logo=css3&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-30363d?style=flat-square&logo=vite&logoColor=white)
+![Leaflet](https://img.shields.io/badge/Leaflet-30363d?style=flat-square&logo=leaflet&logoColor=white)
+![Capacitor](https://img.shields.io/badge/Capacitor-30363d?style=flat-square&logo=capacitor&logoColor=white)
+
+**Infrastructure**<br>
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-30363d?style=flat-square&logo=cloudflare&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-30363d?style=flat-square&logo=githubactions&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-30363d?style=flat-square&logo=githubpages&logoColor=white)
 
 ---
 
