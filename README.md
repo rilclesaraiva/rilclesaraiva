@@ -1,6 +1,6 @@
 # Rilcle Saraiva
 
-Independent developer based in Belém, Brazil. I build free, open-source apps and web tools, with privacy as a starting point.
+Independent developer based in Brazil. I build free, open-source apps and web tools, with privacy as a starting point.
 
 [Email](mailto:saraivarilcle@gmail.com) · [Support my work](https://buymeacoffee.com/saraivarilcle)
 
